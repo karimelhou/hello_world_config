@@ -1,0 +1,9 @@
+<section class="hello-container" aria-live="polite">
+  <h1 class="hello-title">Hello World Enterprise</h1>
+  <ng-container *ngIf="helloResponse$ | async as response; else loading">
+    <p class="hello-message">{{ response.message }}</p>
+  </ng-container>
+  <ng-template #loading>
+    <p class="hello-loading">Loading greeting...</p>
+  </ng-template>
+</section>
