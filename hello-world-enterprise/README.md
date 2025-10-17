@@ -13,6 +13,10 @@ hello-world-enterprise/
 └── README.md
 ```
 
+## 📚 Documentation
+
+- [Comprehensive Project Documentation](docs/PROJECT_DOCUMENTATION.md) – architecture, workflows, and extension guidance for development and operations teams.
+
 ## 🚀 Getting Started
 
 ### Prerequisites
