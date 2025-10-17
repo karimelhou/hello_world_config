@@ -1,0 +1,14 @@
+<main class="layout">
+  <nav class="layout__nav">
+    <a
+      routerLink="/hello"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      Home
+    </a>
+  </nav>
+  <section class="layout__content">
+    <router-outlet></router-outlet>
+  </section>
+</main>

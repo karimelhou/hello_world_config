@@ -1,0 +1,25 @@
+version: '3.9'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: hello-world-enterprise-backend:latest
+    container_name: hello-world-enterprise-backend
+    env_file: .env
+    ports:
+      - "8080:8080"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: hello-world-enterprise-frontend:latest
+    container_name: hello-world-enterprise-frontend
+    depends_on:
+      - backend
+    environment:
+      - BACKEND_URL=http://backend:8080
+    ports:
+      - "4200:80"
